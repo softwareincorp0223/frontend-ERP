@@ -1,12 +1,13 @@
 // src/components/Sidebar.tsx
 import { NavLink } from "react-router-dom"
-import { Home, Settings, Users } from "lucide-react"
+import { Home, Settings, Users,UserStar} from "lucide-react"
 
 export function Sidebar() {
   const items = [
     { name: "Login", to: "/login", icon: Home },
     { name: "Inicio", to: "/dashboard", icon: Home },
     { name: "Usuarios", to: "/users", icon: Users },
+    { name: "Prospectos", to: "/prospects", icon: UserStar  },
     { name: "Configuración", to: "/settings", icon: Settings },
   ]
 
